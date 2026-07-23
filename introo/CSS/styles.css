@@ -1,0 +1,48 @@
+body{
+    background-color:pink;
+}
+h1{
+    font-size: 70;
+}
+
+/*Style Layout*/
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{background-color: rgb(69, 239, 182);
+    font-size: 200px;
+    text-align: center;
+    height: 250px;
+}
+nav{
+    background-color: blanchedalmond;
+    color: blue;
+    float: left;
+    width: 15%;
+    font-size: 45px;
+    height: 320px;
+    padding: 20px;
+}
+article{
+    background-color: burlywood;
+    font-size: 45px;
+   float: left;
+    width: 85%;
+    height: 320px;
+    padding: 20px;
+}
+footer{
+    padding: 20px;
+    background-color: chartreuse;
+     font-size: 60px;
+    text-align: center;
+    height: auto;
+}
+@media (max-width:600px){
+    nav , article{
+        width: 100%;
+        height: auto;
+    }
+    header,footer{font-size: 60px;}
+}
